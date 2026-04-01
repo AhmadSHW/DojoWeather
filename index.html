@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DojoWeather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="nav">
+            <h1 class="nav-title">DojoWeather</h1>
+            <ul class="nav-links">
+                <li><a href="#" onclick="loading()">Burbank</a></li>
+                <li><a href="#" onclick="loading()">Chicago</a></li>
+                <li><a href="#" onclick="loading()">Dallas</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-body">
+            <div class="city-header">
+                <h2>San Jose</h2>
+                <div class="temp-selector">
+                    <span>show temperature in </span>
+                    <select id="unit" onchange="convert(this)">
+                        <option value="c">°C</option>
+                        <option value="f">°F</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="weather-row">
+                <div class="card">
+                    <h3>Today</h3>
+                    <img src="rain.png" alt="rain">
+                    <p>some rain</p>
+                    <div class="temps">
+                        <span class="high">24</span>°
+                        <span class="low">18</span>°
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Tomorrow</h3>
+                    <img src="sunny.png" alt="sun">
+                    <p>some sun</p>
+                    <div class="temps">
+                        <span class="high">27</span>°
+                        <span class="low">19</span>°
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Friday</h3>
+                    <img src="cloud.png" alt="clouds">
+                    <p>some clouds</p>
+                    <div class="temps">
+                        <span class="high">21</span>°
+                        <span class="low">16</span>°
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Saturday</h3>
+                    <img src="sunny.png" alt="sun">
+                    <p>some sun</p>
+                    <div class="temps">
+                        <span class="high">26</span>°
+                        <span class="low">21</span>°
+                    </div>
+                </div>
+            </div>
+
+            <div id="cookie-box">
+                <div class="cookie-text">
+                    <img src="cockie.png" alt="cookie" width="50">
+                    <p>Stop! Cookie time. We use cookies (sadly not edible ones) to personalize content and ads. <a href="#">Read more...</a></p>
+                </div>
+                <button onclick="acceptCookies()">I Accept</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
